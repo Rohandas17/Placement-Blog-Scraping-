@@ -1,0 +1,3 @@
+pip install requests beautifulsoup4 openpyxl pypdf xlrd
+cd "C:\Users\rohan\Downloads"
+python placement_scraper.py --cookie-file cookie.txt
